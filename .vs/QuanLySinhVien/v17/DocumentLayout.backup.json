@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|c:\\users\\tangv\\downloads\\quanlysinhvien\\quanlysinhvien\\frmdistributedmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\frmdistributedmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|c:\\users\\tangv\\downloads\\quanlysinhvien\\quanlysinhvien\\frmdistributedmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\frmdistributedmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|c:\\users\\tangv\\downloads\\quanlysinhvien\\quanlysinhvien\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|c:\\users\\tangv\\downloads\\quanlysinhvien\\quanlysinhvien\\distributedsinhviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\distributedsinhviendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\quanlysinhvien\\distributeddatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\distributeddatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\quanlysinhvien\\databaseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\databaseconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|c:\\users\\tangv\\downloads\\quanlysinhvien\\quanlysinhvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B3D4E1-5273-44AE-865C-0F1B0E65FDC1}|QuanLySinhVien\\QuanLySinhVien.csproj|solutionrelative:quanlysinhvien\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmDistributedMain.cs",
+              "DocumentMoniker": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\frmDistributedMain.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\frmDistributedMain.cs",
+              "ToolTip": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\frmDistributedMain.cs",
+              "RelativeToolTip": "QuanLySinhVien\\frmDistributedMain.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAUwAQCAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:23:31.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDistributedMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\frmDistributedMain.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\frmDistributedMain.cs",
+              "ToolTip": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\frmDistributedMain.cs [Design]",
+              "RelativeToolTip": "QuanLySinhVien\\frmDistributedMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:22:04.036Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GlobalConfig.cs",
+              "DocumentMoniker": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\GlobalConfig.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\GlobalConfig.cs",
+              "ToolTip": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\GlobalConfig.cs",
+              "RelativeToolTip": "QuanLySinhVien\\GlobalConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:01:17.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\Program.cs",
+              "ToolTip": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\Program.cs",
+              "RelativeToolTip": "QuanLySinhVien\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T09:02:33.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DistributedDatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\DistributedDatabaseHelper.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\DistributedDatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\DistributedDatabaseHelper.cs",
+              "RelativeToolTip": "QuanLySinhVien\\DistributedDatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:00:42.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseConfig.cs",
+              "DocumentMoniker": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\DatabaseConfig.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\DatabaseConfig.cs",
+              "ToolTip": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\DatabaseConfig.cs",
+              "RelativeToolTip": "QuanLySinhVien\\DatabaseConfig.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA2wA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T09:00:39.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DistributedSinhVienDAL.cs",
+              "DocumentMoniker": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\DistributedSinhVienDAL.cs",
+              "RelativeDocumentMoniker": "QuanLySinhVien\\DistributedSinhVienDAL.cs",
+              "ToolTip": "C:\\Users\\tangv\\Downloads\\QuanLySinhVien\\QuanLySinhVien\\DistributedSinhVienDAL.cs",
+              "RelativeToolTip": "QuanLySinhVien\\DistributedSinhVienDAL.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAAswCMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T08:55:20.755Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
